@@ -1,19 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3ECF8E,100:0077B5&height=200&section=header&text=Haseeb%20Ahmad&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=ML%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20Open%20Source%20Contributor&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3ECF8E,100:0077B5&height=200&section=header&text=Haseeb%20Ahmad&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%2F%20ML%20Engineer%20%7C%20Agentic%20AI%20%7C%20Full-Stack%20Developer&descAlignY=58&descSize=18" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=24\&duration=3000\&pause=1000\&color=3ECF8E\&center=true\&vCenter=true\&width=700\&height=50\&lines=ML+Engineer;Full-Stack+Developer;Agentic+AI+Builder;Open+Source+Contributor;Building+Production-Grade+AI+Systems)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=1000&color=3ECF8E&center=true&vCenter=true&width=700&height=50&lines=AI+%2F+ML+Engineer;Agentic+AI+Builder;LangGraph+%26+RAG+Systems;Full-Stack+Developer;Open+Source+Contributor)](https://git.io/typing-svg)
 
-Building **AI-powered production systems** and full-stack applications — from intelligent agents to scalable web platforms.<br/>
-Focused on **AI/ML, Agentic AI, Backend Engineering, and Developer Tooling**.<br/>
+Computer Science student and software engineer building **production-oriented, AI-driven systems** — from multi-agent workflows and RAG pipelines to scalable backends.<br/>
+Focused on **AI/ML, Agentic AI, LLM applications, and Backend Engineering**.<br/>
 📍 Lahore, Pakistan 🇵🇰 — open to opportunities, collaborations & open source.
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/Haseebx162006)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://linkedin.com/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=vercel\&logoColor=white)](https://vercel.com/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:your-email@example.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Haseebx162006)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/haseeb-ahmad-6b506a355)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:haseebahmad0160@gmail.com)
 
 </div>
 
@@ -23,33 +22,32 @@ Focused on **AI/ML, Agentic AI, Backend Engineering, and Developer Tooling**.<br
 
 ```yaml
 name: "Haseeb Ahmad"
-role: "AI Engineer & Full-Stack Developer"
+role: "AI / ML Engineer"
+education: "B.Sc. Computer Science @ COMSATS University Islamabad, Lahore (2024 – 2028)"
+cgpa: "3.92 / 4.0"
 
 focus:
-  - Artificial Intelligence & Machine Learning
   - Agentic AI & LLM Applications
+  - RAG & Corrective-RAG Pipelines
+  - Machine Learning Lifecycle (data → model → deployment)
+  - Backend Engineering with FastAPI & Node.js
   - Full-Stack Development
-  - Backend Engineering
-  - RAG & Vector Databases
-  - Open Source & AI Research
+  - Open-Source AI Infrastructure
 
 currently_learning:
-  - Deep Learning
-  - Transformers
-  - Reinforcement Learning
-  - Distributed AI Systems
+  - MLOps
+  - Model Deployment Pipelines
+  - Scalable AI Systems
 
 building:
-  - Autonomous AI Agents
-  - AI-powered SaaS Applications
-  - Production-grade backend systems
-  - Developer & AI tooling
+  - Autonomous multi-agent systems
+  - Evidence-grounded RAG applications
+  - Production-grade AI backends
 
 open_to:
-  - AI/ML Opportunities
+  - AI/ML Engineering Roles
   - Software Engineering Roles
   - Open Source Collaboration
-  - Research Opportunities
   - Hackathons
 
 fun_fact: "I like turning AI ideas into systems that actually work 🚀"
@@ -57,153 +55,94 @@ fun_fact: "I like turning AI ideas into systems that actually work 🚀"
 
 ---
 
-## 💼 What I Do
-
-### 🤖 AI & Machine Learning
-
-I build intelligent systems using modern AI/ML techniques, with a particular interest in **LLMs, Agentic AI, RAG, Transformers, and AI-powered applications**.
-
-* Machine Learning
-* Deep Learning
-* Transformers & Attention
-* LLM Applications
-* RAG Systems
-* Vector Databases
-* AI Agents
-* LangChain & LangGraph
-* Model Evaluation & Experimentation
-
-### 💻 Full-Stack Development
-
-I build complete applications from backend APIs to production-ready interfaces.
-
-* Next.js
-* React
-* TypeScript
-* Node.js
-* Express
-* FastAPI
-* MongoDB
-* PostgreSQL
-* REST APIs
-* Authentication & Authorization
-* Cloud & Deployment
-
-### ⚙️ Backend & Systems
-
-My stronger interest is on the **backend and systems side** — designing APIs, databases, asynchronous workflows and scalable services.
-
-* FastAPI
-* Node.js / Express
-* MongoDB
-* Redis
-* Docker
-* Git & GitHub
-* API Design
-* Distributed Systems fundamentals
-
----
-
 ## 🚀 Featured Projects
 
-### 🤖 Autonomous AI Sales Agent
+### 🤖 CodeCrew — Autonomous Multi-Agent Software House
 
-**LangGraph · LangChain · Gemini · RAG · Chroma · FastAPI · Next.js**
+**Python · FastAPI · LangGraph · React · PostgreSQL · GitHub API** · [🔗 Live Demo](https://codecrew-ashen.vercel.app/)
 
-An agentic AI system designed to automate the B2B sales workflow.
+An autonomous multi-agent platform that simulates a full development team for repository analysis, architecture planning, code generation, testing, and documentation.
 
-Features include:
-
-* Lead discovery
-* Lead filtering
-* Deep company research
-* Lead qualification
-* Decision-maker identification
-* Service matching
-* Personalized outreach
-* Email automation
-* Response classification
-* Meeting scheduling
-* Persistent agent memory
+* Stateful **LangGraph** workflow with specialized Planner, Backend, Frontend, Database, Testing, and Documentation agents collaborating via structured agent state
+* **GitHub automation**: repo cloning, codebase analysis, feature-branch creation, automated implementation, and verified Pull Requests
+* Fault-tolerant execution with PostgreSQL/SQLite checkpointers, JWT/Argon2 auth, sandboxed repo processing, and CI/CD validation (Ruff, Prettier, TypeScript)
 
 ---
 
-### 🛰️ AXRAY — AI Agent Observability
+### 🎓 MentorX — AI Academic Intelligence & Admission Guidance
 
-**OpenTelemetry · SigNoz · Docker · AI Agents**
+**Next.js · FastAPI · LangGraph · Qdrant · PostgreSQL · Gemini · Groq** · [🔗 Live Demo](https://mentor-x-beryl.vercel.app/)
 
-An AI-agent observability project focused on understanding and monitoring autonomous agent workflows.
+An agentic guidance platform offering data-backed university admission counseling, aggregate and merit calculations, and degree-transition guidance for FSc and O/A-Level students.
 
-The system explores:
-
-* Agent execution tracing
-* OpenTelemetry instrumentation
-* AI workflow observability
-* Production monitoring
-* Agent performance analysis
-
-Built for the **WeMakeDevs × SigNoz Agents of SigNoz Hackathon**.
+* Adaptive **LangGraph RAG pipeline**: retrieves and grades relevance, conditionally rewrites queries, runs Tavily web search, then refines context for evidence-grounded answers
+* Hybrid knowledge system: **Qdrant** for semantic retrieval of prospectuses/policies/merit documents, **PostgreSQL + SQLAlchemy** for users, metadata, and transactions
+* Google OAuth with role-based authorization, plus an admin ingestion pipeline (PDF extraction, configurable chunking, embeddings, vector indexing)
 
 ---
 
-### 🏫 COMSATS Society Management System
+### 🚗 CampuzLift — Intelligent Campus Ride-Sharing Platform
 
-**Next.js · TypeScript · Node.js · Express · MongoDB**
+**React · Node.js · Express · PostgreSQL · Prisma** · [🔗 Live Demo](https://campuz-lift.vercel.app/)
 
-A full-stack university society management platform designed to support real users.
+A full-stack carpooling platform matching student and faculty drivers with passengers along fixed-route corridors.
 
-Features include:
-
-* Role-based authentication
-* Society management
-* Event management
-* Attendance
-* QR-based workflows
-* REST APIs
-* MongoDB data management
-* AI-powered features
+* Custom **geospatial matching engine** computing point-to-route distances and verifying pickup/drop-off directionality
+* Weighted ranking by route compatibility, pickup proximity, schedule alignment, and driver ratings
+* Cut route storage by **70%+** using PostgreSQL caching and Douglas-Peucker simplification while keeping **10 m spatial accuracy**
 
 ---
 
-### 🚗 NearMe Services
+### 🛰️ Other Work
 
-**Flutter · FastAPI · MongoDB**
-
-A service-discovery application connecting users with nearby service providers.
-
-Focused on:
-
-* Location-based discovery
-* REST APIs
-* Mobile application development
-* Backend architecture
-* MongoDB
+* **Autonomous AI Sales Agent** — LangGraph, Gemini, RAG, Chroma, FastAPI, Next.js: automates B2B lead discovery, qualification, personalized outreach, and meeting scheduling
+* **AXRAY** — OpenTelemetry + SigNoz observability for AI agents, built for the WeMakeDevs × SigNoz *Agents of SigNoz* Hackathon
+* **COMSATS Society Management System** — Next.js, TypeScript, Node.js, Express, MongoDB: role-based auth, events, attendance, QR workflows
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 🧠 AI / ML
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,pytorch" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge" />
-<img src="https://img.shields.io/badge/RAG-0077B5?style=for-the-badge" />
-<img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge" />
-
-</div>
-
 ### 🔤 Languages
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,ts,js,java,cpp" />
+<img src="https://skillicons.dev/icons?i=python,java,js,ts" />
+
+</div>
+
+### 🤖 AI & Agent Systems
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/RAG%20%2F%20Corrective--RAG-0077B5?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Agentic%20AI-412991?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge" />
+
+</div>
+
+### 📈 Machine Learning
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge" />
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />
+
+</div>
+
+### ⚙️ Backend & Databases
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,postgres,mongodb,prisma" />
 
 </div>
 
@@ -211,40 +150,19 @@ Focused on:
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" />
 
 </div>
 
-### ⚙️ Backend
+### ☁️ DevOps & Tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" />
+<img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,vercel" />
 
-<br/><br/>
+<br/>
 
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,redis" />
-
-</div>
-
-### ☁️ Cloud & DevOps
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=docker,git,github,aws,vercel,linux" />
-
-</div>
-
-### 🤖 AI Platforms & Tools
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white" />
-<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Chroma-FF6F61?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge" />
-<img src="https://img.shields.io/badge/OpenTelemetry-7B42BC?style=for-the-badge&logo=opentelemetry&logoColor=white" />
-<img src="https://img.shields.io/badge/SigNoz-000000?style=for-the-badge" />
+*MLOps — currently learning*
 
 </div>
 
@@ -266,19 +184,23 @@ Focused on:
 
 ---
 
-# 🏆 Achievements
+## 🏆 Achievements
 
-- 🥇 **1st Place** — LoopLab Web Hackathon 2026
-- 🥇 **1st Place** — HireOnRank Web Hackathon 2026
-- 🎖️ **Bronze Fellow** — Dev Weekend MERN Fellowship (selected from 800+ applicants)
-- 🛰️ **Built AXRAY** — OTel-native AI agent observability platform for WeMakeDevs × SigNoz Hackathon
+* 🥇 **1st Place** — 2× Web Hackathon 2026 (LoopLab, HireOnRank)
+* 🥉 **3rd Place** — App Development Competition, SOFTEC '26
+* 🎖️ **Bronze Fellow** — Dev Weekend MERN Fellowship (selected from 800+ applicants)
+* 🛰️ **Built AXRAY** — OTel-native AI agent observability for the WeMakeDevs × SigNoz Hackathon
 
 ---
 
 ## 🎓 Leadership & Community
 
-- 🧭 **Co-Tech Lead** — Google Developers on campus , COMSATS
-- 🧭 **Tech Lead** — CTEC (University Tech Society)
+**Technical Lead — Google Developers Groups on Campus (GDGoC), COMSATS Lahore** · 2025 – Present
+
+* Led technical initiatives and coordinated 2+ technical events and workshops
+* Maintained and improved the community website with new features and UX upgrades
+* Built an automatic certificate generation and download system, cutting manual admin work
+* Mentored **50+ students** in Programming Fundamentals and Object-Oriented Programming
 
 ---
 
@@ -287,6 +209,8 @@ Focused on:
 ### 💬 Let's Build Something Intelligent
 
 *Turning ideas into AI-powered systems that solve real problems.*
+
+📧 [haseebahmad0160@gmail.com](mailto:haseebahmad0160@gmail.com)
 
 <br/>
 
