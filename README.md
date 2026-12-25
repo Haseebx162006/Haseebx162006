@@ -20,7 +20,13 @@
 
 ## 🌐 Work in Open Source
 
-<!-- OSS_SUMMARY_START -->**15 merged PRs** across open-source security tooling, AI verification, distributed automation, and full-stack web platforms — plus **2 open PRs** at OWASP and **19 issues & security audits** reported.<!-- OSS_SUMMARY_END --> Full Proof of Work & technical write-ups: **[`Haseebx162006/Open_Source`](https://github.com/Haseebx162006/Open_Source)**.
+<!-- OSS_SUMMARY_START -->
+
+**15 merged PRs** across open-source security tooling, AI verification, distributed automation, and full-stack web platforms — plus **2 open PRs** at OWASP and **19 issues & security audits** reported.
+
+<!-- OSS_SUMMARY_END -->
+
+Full Proof of Work & technical write-ups: **[`Haseebx162006/Open_Source`](https://github.com/Haseebx162006/Open_Source)**.
 
 <div align="center">
 
