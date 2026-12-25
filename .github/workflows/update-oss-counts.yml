@@ -1,0 +1,44 @@
+name: Update Open Source Counts
+
+on:
+  schedule:
+    # Runs automatically every 6 hours to detect newly merged PRs and issues
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-oss-counts
+  cancel-in-progress: false
+
+jobs:
+  sync-counts:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch live PR & issue counts and update README
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_PROFILE_USER: ${{ github.repository_owner }}
+        run: python3 scripts/update_oss_counts.py
+
+      - name: Commit and push if counts changed
+        run: |
+          if git diff --quiet README.md; then
+            echo "README.md counts unchanged — nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore(readme): auto-update open-source PR and issue counts"
+          git push
