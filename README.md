@@ -1,22 +1,10 @@
-<div align="center">
+# Haseeb Ahmad
 
-<img alt="Haseeb Ahmad Header" src="https://capsule-render.vercel.app/api?type=waving&color=0:064e3b,55:047857,100:10b981&height=190&section=header&text=Haseeb%20Ahmad&fontSize=54&fontColor=f0fdf4&animation=fadeIn&fontAlignY=38&desc=Open%20Source%20Contributor%20%7C%20AI%2FML%20%7C%20Backend%20Engineer&descAlignY=60&descSize=17" width="100%" />
+**Open Source Contributor · AI/ML & Backend Engineer**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=10B981&center=true&vCenter=true&width=720&height=36&lines=Contributing+to+OWASP+%2F+AOSSIE-Org;Supply+Chain+Security+%E2%80%A2+AppSec+%E2%80%A2+Reliability;Building+Agentic+AI+%26+RAG+Systems+in+Production;FastAPI+%E2%80%A2+Next.js+%E2%80%A2+LangGraph+%E2%80%A2+TypeScript)](https://git.io/typing-svg)
+Building reliable AI systems, backend services, and full-stack software — with an active focus on open-source tooling, RAG pipelines, and distributed reliability.
 
-<p>
-  I build <strong>reliable AI systems, security tooling, and full-stack software</strong> — with an active focus on<br/>
-  <strong>open-source supply chain security, distributed pipeline integrity, and agentic architectures.</strong>
-</p>
-
-<a href="https://portfolio-x-zeta-lilac.vercel.app"><img src="https://img.shields.io/badge/Portfolio-10b981?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://github.com/Haseebx162006/Open_Source"><img src="https://img.shields.io/badge/Open_Source_PoW-0d1117?style=for-the-badge&logo=github&logoColor=34d399" alt="Open Source Proof of Work"/></a>
-<a href="https://linkedin.com/in/haseeb-ahmad-6b506a355"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:haseebahmad0160@gmail.com"><img src="https://img.shields.io/badge/Email-1f2937?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-
-</div>
-
-<br/>
+---
 
 ## 🌐 Work in Open Source
 
@@ -63,159 +51,61 @@ See **[`Haseebx162006/Open_Source`](https://github.com/Haseebx162006/Open_Source
 
 </details>
 
-<br/>
+---
 
-## 🚀 Recent & Featured Projects
+## Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🚗 <a href="https://github.com/Haseebx162006/Campus_lift">CampusLift</a></h3>
-      <p><strong>Spatial Corridor Carpooling & Real-Time Ride Platform</strong></p>
-      <p>Matches drivers & passengers along real driving routes via two-stage <strong>SQL Server <code>GEOGRAPHY</code></strong> prefiltering and Python polyline scoring, with deadlock-safe atomic seat booking (<code>UPDLOCK, ROWLOCK</code>), Argon2id auth, rotating refresh cookies, and live WebSocket chat.</p>
-      <p><code>Next.js 16</code> <code>FastAPI</code> <code>SQL Server</code> <code>OSRM</code> <code>WebSockets</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📦 <a href="https://github.com/Haseebx162006/DelaySense">DelaySense</a> &nbsp;<sup><a href="https://delay-sense.vercel.app">Live ↗</a></sup></h3>
-      <p><strong>AI Supply Chain Delay Prediction & Risk Engine</strong></p>
-      <p>Stacking ensemble (<strong>LightGBM · CatBoost · XGBoost</strong> + L2 meta-learner) trained on 180K+ freight records achieving <strong>~89.5% precision</strong> & 0.855 PR-AUC, with batch CSV manifest inference, corridor telemetry, and what-if stress testing.</p>
-      <p><code>Python</code> <code>FastAPI</code> <code>Next.js</code> <code>XGBoost</code> <code>Docker</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛡️ <a href="https://github.com/Ehtesham-Zahid/examguard">Examify</a> &nbsp;<sup><a href="https://examguard-28zl.onrender.com/">Live ↗</a></sup></h3>
-      <p><strong>Failure-Resilient AI Assessment Platform — 🥇 1st Place</strong></p>
-      <p>Technoverse 5.0 winner built local-first with an <strong>IndexedDB outbox</strong>, outage time compensation, Bayesian blueprint balancing, prompt-injection-resistant Claude grading, Ed25519 QR certificates, and SHA-256 hash-chained audit logs.</p>
-      <p><code>TypeScript</code> <code>React 19</code> <code>Express 5</code> <code>PostgreSQL</code> <code>Claude AI</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎓 <a href="https://github.com/Haseebx162006/MentorX">MentorX</a> &nbsp;<sup><a href="https://mentor-x-beryl.vercel.app">Live ↗</a></sup></h3>
-      <p><strong>Agentic Academic Intelligence & Corrective-RAG</strong></p>
-      <p>Adaptive <strong>LangGraph RAG pipeline</strong> with relevance grading, conditional query rewriting, and Tavily fallback — backed by hybrid <strong>Qdrant</strong> vector retrieval, PostgreSQL/SQLAlchemy, Google OAuth, and an admin PDF ingestion pipeline.</p>
-      <p><code>LangGraph</code> <code>Qdrant</code> <code>FastAPI</code> <code>Next.js</code> <code>Gemini</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🤖 <a href="https://github.com/Haseebx162006/CodeCrew">CodeCrew</a> &nbsp;<sup><a href="https://codecrew-ashen.vercel.app">Live ↗</a></sup></h3>
-      <p><strong>Autonomous Multi-Agent Software House</strong></p>
-      <p>Stateful <strong>LangGraph</strong> multi-agent workflow orchestrating Planner, Backend, Frontend, Database, Testing, and Docs agents — automating repo cloning, branch creation, implementation, CI checks, and verified Pull Requests.</p>
-      <p><code>Python</code> <code>LangGraph</code> <code>FastAPI</code> <code>React</code> <code>PostgreSQL</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🏎️ <a href="https://github.com/Haseebx162006/NeuroPilot">NeuroPilot</a></h3>
-      <p><strong>Neuro-Symbolic Autonomous Racing Agent</strong></p>
-      <p>Hybrid autonomous control architecture combining <strong>fuzzy logic controllers</strong> (corner braking & collision-risk assessment), symbolic decision rules, sensor pipelines, and trajectory planning inside a custom racing environment.</p>
-      <p><code>Python</code> <code>Fuzzy Logic</code> <code>Neuro-Symbolic AI</code> <code>Planning</code></p>
-    </td>
-  </tr>
-</table>
+- **[CampusLift](https://github.com/Haseebx162006/Campus_lift)** — Spatial corridor carpooling platform with SQL Server `GEOGRAPHY` prefiltering, polyline scoring, deadlock-safe atomic seat booking, Argon2id auth, and real-time WebSocket chat. (`Next.js 16`, `FastAPI`, `SQL Server`)
+- **[DelaySense](https://github.com/Haseebx162006/DelaySense)** ([Live](https://delay-sense.vercel.app)) — Supply-chain delay prediction engine using a LightGBM/CatBoost/XGBoost stacking ensemble on 180K+ freight records (~89.5% precision, 0.855 PR-AUC). (`Python`, `FastAPI`, `Next.js`, `Docker`)
+- **[Examify](https://github.com/Ehtesham-Zahid/examguard)** ([Live](https://examguard-28zl.onrender.com/)) — Failure-resilient local-first AI examination platform with IndexedDB outbox, Bayesian blueprint balancing, Ed25519 QR certificates, and SHA-256 hash-chained audit logs. 1st Place, Technoverse 5.0. (`TypeScript`, `React 19`, `Express 5`, `PostgreSQL`)
+- **[MentorX](https://github.com/Haseebx162006/MentorX)** ([Live](https://mentor-x-beryl.vercel.app)) — Agentic academic guidance platform with an adaptive LangGraph Corrective-RAG pipeline, Qdrant vector search, and PDF ingestion. (`LangGraph`, `Qdrant`, `FastAPI`, `Next.js`)
+- **[CodeCrew](https://github.com/Haseebx162006/CodeCrew)** ([Live](https://codecrew-ashen.vercel.app)) — Multi-agent LangGraph platform automating repo analysis, architecture planning, code generation, testing, and PR creation. (`Python`, `LangGraph`, `FastAPI`, `React`)
+- **[NeuroPilot](https://github.com/Haseebx162006/NeuroPilot)** — Neuro-symbolic autonomous racing agent with fuzzy corner braking, collision-risk modeling, and trajectory planning. (`Python`, `Fuzzy Logic`)
+- **[PlainSpeak](https://github.com/Haseebx162006/PlainSpeak)** — Fine-tuned LLM assistant translating bills, bank SMS alerts, and official notices into plain 5-point Urdu summaries with scam detection. (`Python`, `Gradio`)
 
-<details>
-<summary><b>➕ More Recent Work</b></summary>
-<br/>
+---
 
-- **[PlainSpeak](https://github.com/Haseebx162006/PlainSpeak)** — Fine-tuned LLM assistant turning complex utility bills, bank SMS alerts, and official notices into a structured 5-point plain Urdu summary with automated scam detection (`Python · Fine-Tuning · Gradio`)
-- **[Society Management System](https://github.com/Haseebx162006/Society-Management-System-)** ([Live](https://society-management-system-beige.vercel.app)) — Full-stack RBAC events, attendance & QR workflows (`TypeScript · Next.js · Node.js · MongoDB`)
-- **AXRAY** — OpenTelemetry + SigNoz observability for AI agents, built for the WeMakeDevs × SigNoz Hackathon
-- **[Portfolio_X](https://github.com/Haseebx162006/Portfolio_X)** ([Live](https://portfolio-x-zeta-lilac.vercel.app)) — Editorial minimal portfolio built with Next.js, TypeScript & Tailwind CSS
+## Stack
 
-</details>
+**Development**  
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java&logoColor=white)
+![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-<br/>
+**AI & ML**  
+![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/-Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![XGBoost](https://img.shields.io/badge/-XGBoost-EC6B23?style=flat-square)
+![Qdrant](https://img.shields.io/badge/-Qdrant-DC244C?style=flat-square)
 
-## 🛠️ Tech Stack
+**Data**  
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/-SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Prisma](https://img.shields.io/badge/-Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 
-<div align="center">
+**DevOps**  
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-**Languages & Core**  
-<img src="https://skillicons.dev/icons?i=python,ts,js,java,go" alt="Languages"/>
+---
 
-**Backend, Data & Frontend**  
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,nextjs,react,tailwind,postgres,mongodb,prisma" alt="Full Stack"/>
+## Connect
 
-**DevOps & Tooling**  
-<img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,vercel" alt="DevOps"/>
-
-<br/>
-
-**AI, Agentic Systems & Security**  
-![LangGraph](https://img.shields.io/badge/LangGraph-111827?style=flat-square&logo=langchain&logoColor=34d399)
-![LangChain](https://img.shields.io/badge/LangChain-111827?style=flat-square&logo=langchain&logoColor=white)
-![Corrective-RAG](https://img.shields.io/badge/Corrective--RAG-065f46?style=flat-square)
-![Qdrant](https://img.shields.io/badge/Qdrant-dc244c?style=flat-square)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-f7931e?style=flat-square&logo=scikit-learn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost_%2F_LightGBM_%2F_CatBoost-0f172a?style=flat-square)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-ff6f00?style=flat-square&logo=tensorflow&logoColor=white)
-![Sigstore](https://img.shields.io/badge/Sigstore_%26_AppSec-1f2937?style=flat-square&logo=shield&logoColor=34d399)
-
-</div>
-
-<br/>
-
-## 🏆 Snapshot & Recognition
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>🏅 Achievements</strong>
-      <ul>
-        <li>🥇 <strong>1st Place</strong> — Technoverse 5.0 Web-e-Thon (Examify)</li>
-        <li>🥇 <strong>1st Place</strong> — HireOnRank Hackathon</li>
-        <li>🥇 <strong>1st Place</strong> — LoopLab Hackathon</li>
-        <li>🥉 <strong>3rd Place</strong> — App Dev Competition, SOFTEC '26</li>
-        <li>🎖️ <strong>Bronze Fellow</strong> — Dev Weekend MERN Fellowship (800+ applicants)</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <strong>🎯 Education & Leadership</strong>
-      <ul>
-        <li>🎓 <strong>B.Sc. Computer Science</strong> · COMSATS University (2024 – 2028)</li>
-        <li>📈 <strong>CGPA:</strong> 3.92 / 4.0</li>
-        <li>👨‍💻 <strong>Technical Lead</strong> — GDGoC (2025 – Present)</li>
-        <li>🤝 <strong>Mentored 50+ students</strong> in PF & OOP; shipped automated certificate workflows</li>
-        <li>🔭 <strong>Currently exploring:</strong> MLOps, LLM evaluation & supply-chain security</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Haseebx162006&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=34d399&icon_color=10b981&text_color=c9d1d9" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Haseebx162006&show_icons=true&count_private=true&hide_border=true&bg_color=ffffff&title_color=047857&icon_color=10b981&text_color=1f2937" />
-  <img width="49%" alt="Haseeb's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Haseebx162006&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=34d399&icon_color=10b981&text_color=c9d1d9" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Haseebx162006&layout=compact&card_width=360&hide_border=true&bg_color=0d1117&title_color=34d399&text_color=c9d1d9" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Haseebx162006&layout=compact&card_width=360&hide_border=true&bg_color=ffffff&title_color=047857&text_color=1f2937" />
-  <img width="48%" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Haseebx162006&layout=compact&card_width=360&hide_border=true&bg_color=0d1117&title_color=34d399&text_color=c9d1d9" />
-</picture>
-
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Haseebx162006&hide_border=true&background=0d1117&ring=10b981&fire=34d399&currStreakLabel=34d399&sideLabels=c9d1d9&dates=8b949e&currStreakNum=f0fdf4&sideNums=f0fdf4&cache_seconds=1800" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Haseebx162006&hide_border=true&background=ffffff&ring=059669&fire=10b981&currStreakLabel=047857&sideLabels=374151&dates=6b7280&currStreakNum=111827&sideNums=111827&cache_seconds=1800" />
-  <img width="68%" alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=Haseebx162006&hide_border=true&background=0d1117&ring=10b981&fire=34d399&currStreakLabel=34d399&sideLabels=c9d1d9&dates=8b949e&currStreakNum=f0fdf4&sideNums=f0fdf4&cache_seconds=1800" />
-</picture>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-**Open to AI/ML Engineering roles, Software Engineering roles & high-impact Open Source collaboration.**
-
-[`Portfolio`](https://portfolio-x-zeta-lilac.vercel.app) · [`Open Source PoW`](https://github.com/Haseebx162006/Open_Source) · [`LinkedIn`](https://linkedin.com/in/haseeb-ahmad-6b506a355) · [`haseebahmad0160@gmail.com`](mailto:haseebahmad0160@gmail.com)
-
-<img alt="Footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,55:047857,100:064e3b&height=90&section=footer" width="100%" />
-
-</div>
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/haseeb-ahmad-6b506a355)
+[![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-x-zeta-lilac.vercel.app)
+[![Open Source PoW](https://img.shields.io/badge/-Open_Source_PoW-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Haseebx162006/Open_Source)
+[![Email](https://img.shields.io/badge/-Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:haseebahmad0160@gmail.com)
