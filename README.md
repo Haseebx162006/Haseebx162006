@@ -1,10 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0c2d23,100:10b981&height=190&section=header&text=Haseeb%20Ahmad&fontSize=54&fontColor=f0fdf4&animation=fadeIn&fontAlignY=38&desc=Open%20Source%20Contributor%20%E2%80%A2%20AI%2FML%20%26%20Security%20Engineer&descAlignY=60&descSize=17&descColor=a7f3d0" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:064e3b,55:047857,100:10b981&height=190&section=header&text=Haseeb%20Ahmad&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Open%20Source%20Contributor%20%E2%80%A2%20AI%2FML%20%26%20Security%20Engineer&descAlignY=60&descSize=17&descColor=d1fae5" />
-  <img alt="Haseeb Ahmad Header" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0c2d23,100:10b981&height=190&section=header&text=Haseeb%20Ahmad&fontSize=54&fontColor=f0fdf4&animation=fadeIn&fontAlignY=38&desc=Open%20Source%20Contributor%20%E2%80%A2%20AI%2FML%20%26%20Security%20Engineer&descAlignY=60&descSize=17&descColor=a7f3d0" width="100%" />
-</picture>
+<img alt="Haseeb Ahmad Header" src="https://capsule-render.vercel.app/api?type=waving&color=0:064e3b,55:047857,100:10b981&height=190&section=header&text=Haseeb%20Ahmad&fontSize=54&fontColor=f0fdf4&animation=fadeIn&fontAlignY=38&desc=Open%20Source%20Contributor%20%7C%20AI%2FML%20%7C%20Security%20Engineering&descAlignY=60&descSize=17" width="100%" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=10B981&center=true&vCenter=true&width=720&height=36&lines=Contributing+to+OWASP+%2F+AOSSIE-Org+%2F+Kubeflow;Supply+Chain+Security+%E2%80%A2+AppSec+%E2%80%A2+Reliability;Building+Agentic+AI+%26+RAG+Systems+in+Production;FastAPI+%E2%80%A2+Next.js+%E2%80%A2+LangGraph+%E2%80%A2+TypeScript)](https://git.io/typing-svg)
 
@@ -196,9 +192,9 @@ Recent engineering work improving redaction safety, lockfile/override parsing ac
   <img width="49%" alt="Haseeb's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Haseebx162006&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=34d399&icon_color=10b981&text_color=c9d1d9" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Haseebx162006&layout=compact&hide_border=true&bg_color=0d1117&title_color=34d399&text_color=c9d1d9" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Haseebx162006&layout=compact&hide_border=true&bg_color=ffffff&title_color=047857&text_color=1f2937" />
-  <img width="46%" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Haseebx162006&layout=compact&hide_border=true&bg_color=0d1117&title_color=34d399&text_color=c9d1d9" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Haseebx162006&layout=compact&card_width=360&hide_border=true&bg_color=0d1117&title_color=34d399&text_color=c9d1d9" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Haseebx162006&layout=compact&card_width=360&hide_border=true&bg_color=ffffff&title_color=047857&text_color=1f2937" />
+  <img width="48%" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Haseebx162006&layout=compact&card_width=360&hide_border=true&bg_color=0d1117&title_color=34d399&text_color=c9d1d9" />
 </picture>
 
 <br/><br/>
@@ -219,10 +215,6 @@ Recent engineering work improving redaction safety, lockfile/override parsing ac
 
 [`Portfolio`](https://portfolio-x-zeta-lilac.vercel.app) · [`Open Source PoW`](https://github.com/Haseebx162006/Open_Source) · [`LinkedIn`](https://linkedin.com/in/haseeb-ahmad-6b506a355) · [`haseebahmad0160@gmail.com`](mailto:haseebahmad0160@gmail.com)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,50:0c2d23,100:0d1117&height=90&section=footer" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,55:047857,100:064e3b&height=90&section=footer" />
-  <img alt="Footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,50:0c2d23,100:0d1117&height=90&section=footer" width="100%" />
-</picture>
+<img alt="Footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,55:047857,100:064e3b&height=90&section=footer" width="100%" />
 
 </div>
