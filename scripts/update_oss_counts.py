@@ -142,9 +142,9 @@ def main() -> int:
     open_word = "PR" if owasp_open_count == 1 else "PRs"
     merged_word = "PR" if featured_total == 1 else "PRs"
     summary_text = (
-        f"**{featured_total} merged {merged_word}** across open-source security tooling, AI verification, "
+        f"\n\n**{featured_total} merged {merged_word}** across open-source security tooling, AI verification, "
         f"distributed automation, and full-stack web platforms — plus **{owasp_open_count} open {open_word}** "
-        f"at OWASP and **{issues_count} issues & security audits** reported."
+        f"at OWASP and **{issues_count} issues & security audits** reported.\n\n"
     )
     updated = replace_block(updated, "OSS_SUMMARY", summary_text)
 
