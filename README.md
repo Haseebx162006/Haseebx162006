@@ -1,8 +1,8 @@
 <div align="center">
 
-<img alt="Haseeb Ahmad Header" src="https://capsule-render.vercel.app/api?type=waving&color=0:064e3b,55:047857,100:10b981&height=190&section=header&text=Haseeb%20Ahmad&fontSize=54&fontColor=f0fdf4&animation=fadeIn&fontAlignY=38&desc=Open%20Source%20Contributor%20%7C%20AI%2FML%20%7C%20Security%20Engineering&descAlignY=60&descSize=17" width="100%" />
+<img alt="Haseeb Ahmad Header" src="https://capsule-render.vercel.app/api?type=waving&color=0:064e3b,55:047857,100:10b981&height=190&section=header&text=Haseeb%20Ahmad&fontSize=54&fontColor=f0fdf4&animation=fadeIn&fontAlignY=38&desc=Open%20Source%20Contributor%20%7C%20AI%2FML%20%7C%20Backend%20Engineer&descAlignY=60&descSize=17" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=10B981&center=true&vCenter=true&width=720&height=36&lines=Contributing+to+OWASP+%2F+AOSSIE-Org+%2F+Kubeflow;Supply+Chain+Security+%E2%80%A2+AppSec+%E2%80%A2+Reliability;Building+Agentic+AI+%26+RAG+Systems+in+Production;FastAPI+%E2%80%A2+Next.js+%E2%80%A2+LangGraph+%E2%80%A2+TypeScript)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=10B981&center=true&vCenter=true&width=720&height=36&lines=Contributing+to+OWASP+%2F+AOSSIE-Org;Supply+Chain+Security+%E2%80%A2+AppSec+%E2%80%A2+Reliability;Building+Agentic+AI+%26+RAG+Systems+in+Production;FastAPI+%E2%80%A2+Next.js+%E2%80%A2+LangGraph+%E2%80%A2+TypeScript)](https://git.io/typing-svg)
 
 <p>
   I build <strong>reliable AI systems, security tooling, and full-stack software</strong> — with an active focus on<br/>
@@ -56,9 +56,8 @@ Recent engineering work improving redaction safety, lockfile/override parsing ac
 | **`Gitcord-GithubDiscordBot`** | [PR #106](https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot/pull/106) → [#104](https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot/issues/104) | Disentangled `pr_merged` from `prs_opened` in aggregation pipelines to restore leaderboard metric accuracy | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
 | **`AppSec Audits`** | [#159](https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot/issues/159) · [#87](https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot/issues/87) · [#197](https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot/issues/197) · [#319](https://github.com/AOSSIE-Org/OpenVerifiableLLM/issues/319) | Reported **Identity-Linking DoS**, hostname regex phishing bypass, **ReDoS / regex injection**, and zero-segment verification false `PASS` | ![Closed](https://img.shields.io/badge/reported-cb2431?style=flat-square) |
 
-### ☸️ More Upstream Contributions
+### 🔀 More Upstream Contributions
 
-- **[`kubeflow/mcp-server`](https://github.com/kubeflow/mcp-server)** — [PR #615](https://github.com/kubeflow/mcp-server/pull/615) → [#612](https://github.com/kubeflow/mcp-server/issues/612) `open`: Validate HPO trial bounds in optimizer spec preview and reject booleans *(+160 / −28)*
 - **[`gdgcuiadmin/gdgoc-cui-website`](https://github.com/gdgcuiadmin/gdgoc-cui-website)** — **5 merged PRs**: community platform migration, automated certification generation & UI refinements
 - **[`gbowne1/codestream`](https://github.com/gbowne1/codestream)** — **3 merged PRs**: live streaming feature, Morgan HTTP logging, and bug fixes
 
