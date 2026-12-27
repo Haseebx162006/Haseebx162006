@@ -12,7 +12,7 @@ Portfolio: [portfolio-x-zeta-lilac.vercel.app](https://portfolio-x-zeta-lilac.ve
 
 <!-- OSS_SUMMARY_START -->
 
-**15 merged PRs** across open-source security tooling, AI verification, distributed automation, and full-stack web platforms — plus **3 open PRs** at OWASP and **19 issues & security audits** reported.
+**15 merged PRs** across open-source security tooling, AI verification, distributed automation, and full-stack web platforms — plus **3 open PRs** at OWASP and **20 issues & security audits** reported.
 
 <!-- OSS_SUMMARY_END -->
 
@@ -23,7 +23,7 @@ Full Proof of Work & technical write-ups: **[`Haseebx162006/Open_Source`](https:
 <!-- OSS_BADGES_START -->
 ![Merged PRs](https://img.shields.io/badge/Merged_PRs-15_(%2B1_other)-8957e5?style=flat-square&logo=git&logoColor=white)
 ![OWASP Open PRs](https://img.shields.io/badge/OWASP_Open_PRs-3-2ea44f?style=flat-square&logo=github&logoColor=white)
-![Issues & Audits Reported](https://img.shields.io/badge/Issues_%26_Audits_Reported-19-f0883e?style=flat-square&logo=github&logoColor=white)
+![Issues & Audits Reported](https://img.shields.io/badge/Issues_%26_Audits_Reported-20-f0883e?style=flat-square&logo=github&logoColor=white)
 ![AOSSIE-Org Merge Rate](https://img.shields.io/badge/AOSSIE--Org_Merge_Rate-5%2F5_(100%25)-10b981?style=flat-square&logo=githubactions&logoColor=white)
 <!-- OSS_BADGES_END -->
 
