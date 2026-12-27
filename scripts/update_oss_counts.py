@@ -26,28 +26,32 @@ FEATURED_REPOS = [
 ]
 
 
+def gh_get_json(url: str, token: str | None) -> dict:
+    """Perform an authenticated GET request against the GitHub REST API."""
+    headers = {
+        "Accept": "application/vnd.github+json",
+        "User-Agent": f"{USERNAME}-oss-counter",
+        "X-GitHub-Api-Version": "2022-11-28",
+    }
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+
+    req = urllib.request.Request(url, headers=headers)
+    try:
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as exc:
+        body = exc.read().decode("utf-8", errors="replace")[:300]
+        raise RuntimeError(f"GitHub API {exc.code} for {url!r}: {body}") from exc
+
+
 def gh_search_all(query: str, token: str | None) -> list[dict]:
     """Fetch all items matching a GitHub issue/PR search query."""
     items: list[dict] = []
     page = 1
     while True:
         params = urllib.parse.urlencode({"q": query, "per_page": 100, "page": page})
-        url = f"{API_BASE}/search/issues?{params}"
-        headers = {
-            "Accept": "application/vnd.github+json",
-            "User-Agent": f"{USERNAME}-oss-counter",
-            "X-GitHub-Api-Version": "2022-11-28",
-        }
-        if token:
-            headers["Authorization"] = f"Bearer {token}"
-
-        req = urllib.request.Request(url, headers=headers)
-        try:
-            with urllib.request.urlopen(req, timeout=20) as resp:
-                data = json.loads(resp.read().decode("utf-8"))
-        except urllib.error.HTTPError as exc:
-            body = exc.read().decode("utf-8", errors="replace")[:300]
-            raise RuntimeError(f"GitHub API {exc.code} for {query!r}: {body}") from exc
+        data = gh_get_json(f"{API_BASE}/search/issues?{params}", token)
 
         if data.get("incomplete_results"):
             raise RuntimeError(f"Incomplete search results returned for {query!r}")
@@ -88,6 +92,24 @@ def replace_block(text: str, marker: str, replacement: str) -> str:
     if not pattern.search(text):
         raise RuntimeError(f"Missing markers {start} ... {end} in {README_PATH}")
     return pattern.sub(f"{start}{replacement}{end}", text, count=1)
+
+
+def replace_inline_repo_badge(text: str, kind: str, repo: str, count: int) -> str:
+    """Update a static shields.io stars/forks badge wrapped in HTML comment markers."""
+    tag = kind.upper()
+    start = f"<!-- {tag}:{repo} -->"
+    end = f"<!-- /{tag}:{repo} -->"
+    pattern = re.compile(rf"{re.escape(start)}.*?{re.escape(end)}", re.DOTALL)
+    if not pattern.search(text):
+        raise RuntimeError(f"Missing markers {start} ... {end} in {README_PATH}")
+    tab = "stargazers" if kind == "stars" else "forks"
+    alt = "Stars" if kind == "stars" else "Forks"
+    badge = (
+        f'<a href="https://github.com/{repo}/{tab}">'
+        f'<img src="https://img.shields.io/badge/{kind}-{count}-0969da?style=flat" height="22" alt="{alt}">'
+        f'</a>'
+    )
+    return pattern.sub(f"{start}{badge}{end}", text, count=1)
 
 
 def replace_inline_merged(text: str, repo: str, count: int) -> str:
@@ -165,7 +187,13 @@ def main() -> int:
     updated = replace_block(updated, "OSS_BADGES", badges_text)
 
     for repo in FEATURED_REPOS:
+        repo_meta = gh_get_json(f"{API_BASE}/repos/{repo}", token)
+        stars = int(repo_meta["stargazers_count"])
+        forks = int(repo_meta["forks_count"])
+        updated = replace_inline_repo_badge(updated, "stars", repo, stars)
+        updated = replace_inline_repo_badge(updated, "forks", repo, forks)
         updated = replace_inline_merged(updated, repo, merged_by_repo[repo])
+        print(f"  {repo}: stars={stars}, forks={forks}, merged={merged_by_repo[repo]}")
 
     if updated == original:
         print("No changes needed; README.md is already up to date.")
