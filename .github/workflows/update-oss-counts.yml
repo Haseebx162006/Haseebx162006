@@ -2,7 +2,7 @@ name: Update Open Source Counts
 
 on:
   schedule:
-    # Runs automatically every 6 hours to detect newly merged PRs and issues
+    # Runs automatically every 6 hours to detect newly merged PRs, issues, stars, and forks
     - cron: "17 */6 * * *"
   workflow_dispatch:
 
@@ -25,7 +25,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Fetch live PR & issue counts and update README
+      - name: Fetch live PR, issue, star & fork counts and update README + SVG badges
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_PROFILE_USER: ${{ github.repository_owner }}
@@ -33,12 +33,12 @@ jobs:
 
       - name: Commit and push if counts changed
         run: |
-          if git diff --quiet README.md; then
-            echo "README.md counts unchanged — nothing to commit."
+          if git diff --quiet README.md badges/ && [ -z "$(git ls-files --others --exclude-standard badges/)" ]; then
+            echo "README.md and badges/ unchanged — nothing to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git commit -m "chore(readme): auto-update open-source PR and issue counts"
+          git add README.md badges/
+          git commit -m "chore(readme): auto-update open-source counts and SVG badges"
           git push
